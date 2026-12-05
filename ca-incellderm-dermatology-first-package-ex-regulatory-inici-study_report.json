@@ -863,5 +863,9 @@
       ],
       "conclusion": "Le INCELLDERM Dermatology First Package EX de RIMAN Skincare démontre une performance physique robuste dans les microclimats canadiens, particulièrement en ce qui concerne la texture et l'absorption pour les peaux sensibles. Cependant, son potentiel de marché est actuellement contraint par un déficit de confiance réglementaire et une justification scientifique perçue insuffisante pour les technologies propriétaires. Le NPS négatif de -10.0 reflète une base de consommateurs largement passive mais sceptique envers les affirmations marketing manquant de données cliniques locales. L'intervention stratégique doit se concentrer sur une transparence radicale : publier des pourcentages de concentration exacts, des numéros de brevet et des données de sécurité validées localement. En tirant parti de la forte demande de clarté 'INCI Descendante' parmi les démographies instruites et aisées, RIMAN peut combler l'écart entre l'efficacité du produit et la confiance des consommateurs, transformant le sentiment neutre en plaidoyer actif dans le secteur compétitif des soins de la peau dermatologiques canadiens."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
